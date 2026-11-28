@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { slugify } from '../Data/services';
 import './Services.css';
 
 // Add each image path as '/images/Services/<name>.jpg' when your images are ready.
@@ -157,7 +159,7 @@ function ServicesGrid() {
     <section className="services-section">
       <div className="services-grid">
         {SERVICES.map((s) => (
-          <article className="services-card" key={s.title}>
+          <article className="services-card" key={s.slug}>
             {s.img ? (
               <img src={s.img} alt={`${s.title} service in Nepal`} loading="lazy" />
             ) : (
@@ -166,13 +168,13 @@ function ServicesGrid() {
             <div className="services-card-body">
               <h3>{s.title}</h3>
               <p>{s.desc}</p>
-              <button
-                type="button"
+              <Link
+                to={`/services/${slugify(s.title)}`}
                 className="services-btn"
                 aria-label={`Browse more about ${s.title}`}
-              >
+             >
                 Browse More
-              </button>
+              </Link>
             </div>
           </article>
         ))}

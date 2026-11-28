@@ -1,5 +1,4 @@
 /* ===== SERVICES HERO ===== */
-/* Scoped with .services-hero so it works even if .about-hero differs */
 .services-hero {
   background: #0f4741;
   color: #fff;
@@ -47,7 +46,7 @@
 .services-card img,
 .services-card-placeholder {
   width: 100%;
-  aspect-ratio: 483 / 310;   /* = 310px tall at 483px wide, scales with the card */
+  aspect-ratio: 483 / 310;
   object-fit: cover;
   display: block;
 }
@@ -81,6 +80,8 @@
 }
 
 .services-btn {
+  display: inline-block;        /* added */
+  text-decoration: none;        /* added */
   margin-top: auto;
   padding: 8px 15px;
   font-size: 15px;
