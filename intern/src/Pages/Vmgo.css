@@ -1,0 +1,233 @@
+/* ===== VMGO HERO ===== */
+.vmgo-hero {
+  background: #0f4741;
+  color: #fff;
+  padding: 36px var(--page-gutter);
+  display: flex;
+  align-items: center;
+  min-height: 120px;
+}
+
+.vmgo-hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* ===== ICON NAV ===== */
+.vmgo-icon-nav {
+  background: #fff;
+  padding: 80px var(--page-gutter) 55px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-items: center;
+}
+
+.vmgo-icon-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  color: #000;
+  font-family: inherit;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.vmgo-icon-btn:hover {
+  color: #007770;
+  transform: translateY(-4px);
+}
+
+.vmgo-icon {
+  display: flex;
+}
+
+.vmgo-svg {
+  width: 120px;
+  height: 120px;
+}
+
+.vmgo-icon-label {
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: inherit;
+}
+
+/* ===== SHARED BLOCK ===== */
+.vmgo-block {
+  padding: 50px var(--page-gutter);
+}
+
+.vmgo-block--white,
+.vmgo-block--grey {
+  background: #fff;
+}
+
+.vmgo-block-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Puts the icon on the right */
+.vmgo-block-inner--reverse {
+  flex-direction: row-reverse;
+}
+
+/* ===== LOGO COLUMN ===== */
+.vmgo-logo-col {
+  flex: 0 0 25%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #007770;
+}
+
+.vmgo-logo-col .vmgo-svg {
+  width: 180px;
+  height: 180px;
+}
+
+/* ===== TEXT CARD ===== */
+.vmgo-card {
+  flex: 1;
+  min-width: 0;
+  border-radius: 14px;
+  padding: 70px 80px;
+}
+
+.vmgo-card--light {
+  background: #e1e1e1;
+}
+
+.vmgo-card--dark {
+  background: #007770;
+  color: #fff;
+}
+
+.vmgo-card h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+.vmgo-card--light h2 {
+  color: #6b7080;
+}
+
+.vmgo-card--dark h2 {
+  color: #fff;
+}
+
+.vmgo-card p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.vmgo-card p:last-child {
+  margin-bottom: 0;
+}
+
+.vmgo-card--light p {
+  color: #000;
+}
+
+.vmgo-card--dark p {
+  color: #fff;
+}
+
+/* ===== LISTS ===== */
+.vmgo-list {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.vmgo-list li {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.vmgo-list li:last-child {
+  margin-bottom: 0;
+}
+
+.vmgo-card--light .vmgo-list li {
+  color: #000;
+}
+
+.vmgo-card--dark .vmgo-list li {
+  color: #fff;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .vmgo-icon-nav {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  .vmgo-icon-nav .vmgo-svg {
+    width: 90px;
+    height: 90px;
+  }
+
+  .vmgo-block-inner,
+  .vmgo-block-inner--reverse {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .vmgo-logo-col {
+    flex: unset;
+  }
+
+  .vmgo-logo-col .vmgo-svg {
+    width: 120px;
+    height: 120px;
+  }
+
+  .vmgo-card {
+    flex: unset;
+    width: 100%;
+    padding: 30px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vmgo-hero {
+    padding: 30px var(--page-gutter);
+    min-height: 90px;
+  }
+
+  .vmgo-hero h1 {
+    font-size: 1.4rem;
+  }
+
+  .vmgo-icon-nav {
+    padding: 40px var(--page-gutter);
+    gap: 20px;
+  }
+
+  .vmgo-block {
+    padding: 40px var(--page-gutter);
+  }
+
+  .vmgo-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .vmgo-card p,
+  .vmgo-list li {
+    font-size: 1rem;
+  }
+}

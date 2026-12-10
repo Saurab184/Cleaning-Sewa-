@@ -1,0 +1,161 @@
+/* ===== HISTORY HERO ===== */
+/* Compact left-aligned bar — matches VMGO and About page style */
+.history-hero {
+  background: #0f4741;
+  color: #fff;
+  padding: 36px var(--page-gutter);
+  display: flex;
+  align-items: center;
+  min-height: 120px;
+}
+
+.history-hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* ===== SHARED SECTION ===== */
+.history-section {
+  padding: 60px var(--page-gutter);
+}
+
+.history-section--white {
+  background: #fff;
+}
+
+.history-section--grey {
+  background: #f9fafb;
+}
+
+.history-section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== HEADINGS & TEXT ===== */
+.history-heading {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.history-text {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #4a5568;
+  margin-bottom: 16px;
+}
+
+/* ===== BEGINNING IMAGE ===== */
+.history-img-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  margin-top: 28px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.history-main-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  background: #e5e9ec;
+}
+
+/* ===== FOUNDERS GRID ===== */
+.history-founders-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.history-founder-card {
+  background: #f9fafb;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  padding: 40px 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.history-founder-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #d1d5db;
+  background: #e5e9ec;
+  display: block;
+}
+
+.history-founder-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.history-founder-role {
+  font-size: 0.88rem;
+  color: #6b7280;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.history-founder-quote {
+  font-size: 14px;
+  line-height: 1.72;
+  color: #4a5568;
+  text-align: center;
+}
+
+/* ===== MILESTONES ===== */
+.history-milestones {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.history-milestone-card {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 28px 32px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.history-milestone-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.history-milestone-card p {
+  font-size: 14px;
+  line-height: 1.72;
+  color: #4a5568;
+}
+
+/* ===== JOURNEY ===== */
+.history-journey-section {
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .history-founders-grid { grid-template-columns: 1fr; }
+  .history-main-img { height: 240px; }
+  .history-milestone-card { padding: 22px 20px; }
+}
+
+@media (max-width: 640px) {
+  .history-hero { padding: 40px var(--page-gutter); min-height: 120px; }
+  .history-hero h1 { font-size: 1.5rem; }
+  .history-section { padding: 40px var(--page-gutter); }
+}

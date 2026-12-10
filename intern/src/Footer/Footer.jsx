@@ -15,10 +15,42 @@ import LogoIcon from "../Logo/LogoIcon";
 import "./Footer.css";
 
 const FOOTER_COLS = [
-  { heading: "Browse More", links: ["Vision & Mission", "History", "Why Us", "Timeline"] },
-  { heading: "Resources", links: ["Gallery", "QR", "Glossary", "Message"] },
-  { heading: "Links", links: ["Calendar", "FAQ", "Testimonials", "Video"] },
-  { heading: "Explore", links: ["Refund Policy", "Partnership", "Blog", "Team"] },
+  {
+    heading: "Browse More",
+    links: [
+      { label: "Vision & Mission", to: "/vmgo" },
+      { label: "History", to: "/history" },
+      { label: "Why Us", to: "#" },
+      { label: "Timeline", to: "#" },
+    ],
+  },
+  {
+    heading: "Resources",
+    links: [
+      { label: "Gallery", to: "#" },
+      { label: "QR", to: "#" },
+      { label: "Glossary", to: "#" },
+      { label: "Message", to: "#" },
+    ],
+  },
+  {
+    heading: "Links",
+    links: [
+      { label: "Calendar", to: "#" },
+      { label: "FAQ", to: "#" },
+      { label: "Testimonials", to: "#" },
+      { label: "Video", to: "#" },
+    ],
+  },
+  {
+    heading: "Explore",
+    links: [
+      { label: "Refund Policy", to: "#" },
+      { label: "Partnership", to: "#" },
+      { label: "Blog", to: "#" },
+      { label: "Team", to: "#" },
+    ],
+  },
 ];
 
 const SOCIALS = [
@@ -73,7 +105,9 @@ function Footer() {
             <h4>{col.heading}</h4>
             <ul>
               {col.links.map((link) => (
-                <li key={link}><a href="#">{link}</a></li>
+                <li key={link.label}>
+                  <Link to={link.to}>{link.label}</Link>
+                </li>
               ))}
             </ul>
           </div>
